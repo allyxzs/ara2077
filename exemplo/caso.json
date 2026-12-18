@@ -1,0 +1,8 @@
+{
+  "problem": "chemistry",
+  "logicalQubits": 100,
+  "physicalPerLogical": 1000,
+  "errorRate": 0.001,
+  "circuitDepth": 10000,
+  "shots": 10000
+}
